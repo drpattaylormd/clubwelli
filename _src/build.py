@@ -105,7 +105,9 @@ def layout(root, title, desc, current, body, hero=False, path=None, image=None, 
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">{canon}{og_img}
-<link rel="icon" href="{root}assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{root}assets/brand/favicon.png" type="image/png" sizes="32x32">
+<link rel="icon" href="{root}assets/brand/icon-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="{root}assets/brand/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Live Welli" href="{root}journal/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -117,7 +119,7 @@ def layout(root, title, desc, current, body, hero=False, path=None, image=None, 
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="hwrap">
-    <a class="brand" href="{root}" aria-label="Club Welli home"><img class="b-dark" src="{root}assets/brand/w-heritage.svg" alt="" width="44" height="40"><img class="b-light" src="{root}assets/brand/w-ivory.svg" alt="" width="44" height="40"></a>
+    <a class="brand" href="{root}" aria-label="Club Welli home"><img class="b-dark" src="{root}assets/brand/monogram-heritage.png" alt="" width="46" height="41"><img class="b-light" src="{root}assets/brand/monogram-white.png" alt="" width="46" height="41"></a>
     <nav class="nav" id="site-nav" aria-label="Main">
       {nav(HEALTH_URL, "Health", "health", True)}
       {nav(root + "mind/", "Mind", "mind")}
@@ -138,7 +140,7 @@ def layout(root, title, desc, current, body, hero=False, path=None, image=None, 
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <img src="{root}assets/brand/welli-ivory.svg" alt="Welli" width="170" height="72">
+        <img src="{root}assets/brand/club-wordmark-white.png" alt="Club Welli" width="220" height="123">
         <p class="footer-motto">A life well lived.</p>
       </div>
       <nav aria-label="Footer">
@@ -157,7 +159,7 @@ def layout(root, title, desc, current, body, hero=False, path=None, image=None, 
 def btn(href, label, kind="solid"):
     return f'<a class="btn btn-{kind}" href="{href}">{label}</a>'
 
-def hero(root, key, alt, eyebrow, h1, sub="", accent="", ctas=None, size=""):
+def hero(root, key, alt, eyebrow, h1, sub="", accent="", ctas=None, size="", mark=""):
     ctas = ctas if ctas is not None else [("#join", "Join the Welli List", "ivory")]
     cta = "".join(btn(h, l, k) for h, l, k in ctas)
     acc = f'<p class="accent">{accent}</p>' if accent else ""
@@ -166,7 +168,7 @@ def hero(root, key, alt, eyebrow, h1, sub="", accent="", ctas=None, size=""):
   {img(root, key, alt, HERO_SIZES, "hero-img", eager=True)}
   <div class="hero-scrim" aria-hidden="true"></div>
   <div class="hero-inner">
-    <span class="eyebrow">{eyebrow}</span>
+    {mark}<span class="eyebrow">{eyebrow}</span>
     <h1>{h1}</h1>
     {acc}{sb}
     <div class="btn-row">{cta}</div>
@@ -438,6 +440,7 @@ def social():
 
 <section class="section join-levels" aria-labelledby="lvl-h">
   <div class="wrap">
+    <img class="seal-mark reveal" src="{r}assets/brand/club-seal-heritage.png" alt="Club Welli" width="96" height="96" loading="lazy">
     {sec_head("How to join", "Open front door. Intentional inner circle.", "", False, "lvl-h")}
     <div class="level-grid reveal">
       <article><span class="mini">Free</span><h3>The Welli List</h3><p>The newsletter, good finds, event news and first access to ticket releases.</p></article>
@@ -611,7 +614,8 @@ def journal_index(posts):
     covers = "".join(f'<li><h3>{t}</h3><p>{d}</p></li>' for t, d in JOURNAL_COVERS)
     return hero(r, "journal-hero", "Calm mountain lake with a mirror reflection", "Live Welli &middot; Editorial and storytelling", "Be curious about the life you are living.",
         "Live Welli is our open front door, for everyone, including people not ready to book or attend. Stories, research made clear and conversations about living well.",
-        "Good reading for a good life.", ctas=[("#stories", "Read the Journal", "ivory"), ("#join", "Get The Welli Edit", "ivory-line")]) + f'''
+        "Good reading for a good life.", ctas=[("#stories", "Read the Journal", "ivory"), ("#join", "Get The Welli Edit", "ivory-line")],
+        mark=f'<img class="hero-seal" src="{r}assets/brand/live-seal-white.png" alt="Live Welli" width="72" height="72">\n    ') + f'''
 <section class="section journal" id="stories" aria-labelledby="st-h">
   <div class="wrap">
     {sec_head("The Journal", "Stories for a life well lived.", "", False, "st-h")}
@@ -652,7 +656,7 @@ def post_page(p, posts):
         "author": [{"@type": "Person", "name": a} for a in authors],
         "image": f"{SITE}/assets/photos/{p['photo']}.jpg", "articleSection": p["category"],
         "mainEntityOfPage": f"{SITE}/journal/{p['slug']}/",
-        "publisher": {"@type": "Organization", "name": "Club Welli", "url": SITE, "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/brand/badge-heritage.svg"}},
+        "publisher": {"@type": "Organization", "name": "Club Welli", "url": SITE, "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/brand/logo-512.png"}},
     }
     head = f'\n<meta property="article:published_time" content="{p["date"].isoformat()}">\n<meta property="article:section" content="{esc(p["category"])}">\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
     rel = f'''<section class="section related" aria-labelledby="rel-h"><div class="wrap">{sec_head("Keep reading", "More from Live Welli", "", False, "rel-h")}<div class="post-grid">{"".join(post_card(r, x) for x in related)}</div></div></section>''' if related else ""
@@ -692,7 +696,7 @@ def p_card(root, p):
             f'<span class="p-brand">{esc(p.get("brand", "Welli"))}</span><h3 class="p-name">{esc(p["name"])}</h3><span class="p-status">Coming soon</span></a>')
 
 def soon_card(root, s):
-    return (f'<div class="p-card soon"><div class="p-img"><img src="{root}assets/brand/badge-heritage.svg" alt="" width="80" height="80" loading="lazy"></div>'
+    return (f'<div class="p-card soon"><div class="p-img"><img src="{root}assets/brand/club-seal-heritage.png" alt="" width="96" height="96" loading="lazy"></div>'
             f'<span class="p-brand">{esc(s.get("brand", "Welli"))}</span><h3 class="p-name">{esc(s["name"])}</h3><span class="p-status">Coming soon</span></div>')
 
 def cat_cards(root, slug, limit=None):
