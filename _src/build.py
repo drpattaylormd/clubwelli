@@ -86,7 +86,7 @@ def signup(tag, heading, text, button="Join the list"):
 
 HOME = f'''<section class="intro" aria-label="A life well lived">
   <div class="wrap">
-    <video id="intro" src="./assets/video/club-intro.mp4" poster="./assets/video/club-intro-end.jpg" muted playsinline autoplay preload="auto" aria-label="A Life Well Lived becomes the Welli logo"></video>
+    <video id="intro" src="./assets/video/club-intro.mp4" poster="./assets/video/club-intro-start.jpg" muted playsinline autoplay preload="auto" aria-label="A Life Well Lived becomes the Welli logo"></video>
   </div>
   <div class="intro-copy">
     <!-- placeholder -->
@@ -148,7 +148,10 @@ HOME = f'''<section class="intro" aria-label="A life well lived">
 /* Intro plays once, then holds on the logo. Reduced motion shows the logo frame. */
 (function () {{
   var v = document.getElementById('intro'); if (!v) return;
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {{ v.removeAttribute('autoplay'); v.pause(); }}
+  var end = './assets/video/club-intro-end.jpg';
+  function showEnd() {{ v.pause(); v.poster = end; if (v.readyState >= 1) v.currentTime = Math.max(0, v.duration - 0.05); else v.addEventListener('loadedmetadata', function () {{ v.currentTime = Math.max(0, v.duration - 0.05); }}, {{once: true}}); }}
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {{ v.removeAttribute('autoplay'); showEnd(); return; }}
+  var p = v.play(); if (p && p.catch) p.catch(showEnd);
 }})();
 </script>'''
 

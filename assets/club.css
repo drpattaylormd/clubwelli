@@ -117,3 +117,19 @@ p { margin: 0 0 1em; }
   .pillar-grid, .way-grid { grid-template-columns: 1fr; }
   .intro video, .intro img { aspect-ratio: 4 / 3; }
 }
+
+/* ===== Mobile pass (Dec 18 2026): badge size, tap targets, shorter photo cards ===== */
+.badge-link { flex-shrink: 0; }
+.signup-form input[type=email] { font-size: 16px; }
+@media (max-width: 640px) {
+  .badge-link img { width: 40px; height: 40px; }
+  .nav { gap: 2px; }
+  .nav a { padding: 11px 9px; font-size: 14px; }
+  .pillar img { aspect-ratio: 4 / 3; }
+  .signup-form input[type=email], .signup-form button { flex: 1 1 100%; width: 100%; min-height: 52px; }
+  .footer-grid nav { display: flex; flex-wrap: wrap; column-gap: 22px; }
+  .footer-grid nav a { display: inline-block; padding: 10px 0; }
+}
+@media (max-width: 360px) {
+  .nav a { padding: 11px 6px; font-size: 13.5px; }
+}
