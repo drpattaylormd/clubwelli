@@ -64,7 +64,7 @@ p { margin: 0 0 1em; }
 @supports (backdrop-filter: blur(8px)) { .site-header, .has-hero .site-header.scrolled { backdrop-filter: blur(10px) saturate(1.1); } .has-hero .site-header { backdrop-filter: none; } }
 .hwrap { height: 100%; max-width: var(--max); margin: 0 auto; padding: 0 var(--gut); display: flex; align-items: center; gap: 28px; }
 .brand { position: relative; display: inline-flex; flex-shrink: 0; width: 46px; height: 46px; }
-.brand img { width: 46px; height: 46px; position: absolute; inset: 0; transition: opacity .4s var(--ease); }
+.brand img { width: 46px; height: 46px; object-fit: contain; position: absolute; inset: 0; transition: opacity .4s var(--ease); }
 .brand .b-light { opacity: 0; }
 .has-hero .site-header:not(.scrolled) .b-light { opacity: 1; }
 .has-hero .site-header:not(.scrolled) .b-dark { opacity: 0; }

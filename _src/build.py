@@ -100,7 +100,6 @@ def layout(root, title, desc, current, body, hero=False, path=None, image=None, 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
-<meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#F7F2E8">
 <meta property="og:site_name" content="Club Welli">
 <meta property="og:type" content="{og_type}">
@@ -118,7 +117,7 @@ def layout(root, title, desc, current, body, hero=False, path=None, image=None, 
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="hwrap">
-    <a class="brand" href="{root}" aria-label="Club Welli home"><img class="b-dark" src="{root}assets/brand/badge-heritage.svg" alt="" width="46" height="46"><img class="b-light" src="{root}assets/brand/badge-cream.svg" alt="" width="46" height="46"></a>
+    <a class="brand" href="{root}" aria-label="Club Welli home"><img class="b-dark" src="{root}assets/brand/w-heritage.svg" alt="" width="44" height="40"><img class="b-light" src="{root}assets/brand/w-ivory.svg" alt="" width="44" height="40"></a>
     <nav class="nav" id="site-nav" aria-label="Main">
       {nav(HEALTH_URL, "Health", "health", True)}
       {nav(root + "mind/", "Mind", "mind")}
@@ -915,8 +914,7 @@ for old, new in {"events": "../social/", "club": "../social/", "coaching": "../m
 today = denver_today().isoformat()
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
     f"  <url><loc>{SITE}/{pth}</loc><lastmod>{lm or today}</lastmod></url>\n" for pth, lm in SITEMAP) + "</urlset>\n")
-# Hidden until the owner approves launch: keep everything noindex and disallowed. At launch, switch to
-# "User-agent: *\nAllow: /\nSitemap: https://clubwelli.com/sitemap.xml\n" and drop the robots meta in layout().
-write("robots.txt", "User-agent: *\nDisallow: /\n")
+# Public since 2026-12-18 (owner approved indexing).
+write("robots.txt", "User-agent: *\nAllow: /\nSitemap: https://clubwelli.com/sitemap.xml\n")
 write("assets/photos/CREDITS.md", credits())
 print(f"built index, mind, body, social, journal ({len(POSTS)} posts{', drafts shown' if DRAFTS else ''}), shop ({len(PRODUCTS)} products), sitemap, feed + redirects")
