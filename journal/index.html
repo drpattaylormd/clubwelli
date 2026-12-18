@@ -7,48 +7,69 @@
 <meta name="description" content="The Journal, The Science and The Welli Edit. Good reading for a good life.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#F7F2E8">
+<meta property="og:site_name" content="Club Welli">
+<meta property="og:type" content="website">
 <meta property="og:title" content="Live Welli | Club Welli">
 <meta property="og:description" content="The Journal, The Science and The Welli Edit. Good reading for a good life.">
+<link rel="canonical" href="https://clubwelli.com/journal/">
+<meta property="og:url" content="https://clubwelli.com/journal/">
+<meta property="og:image" content="https://clubwelli.com/assets/photos/journal-hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Live Welli" href="../journal/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@1,8..60,400;1,8..60,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Source+Serif+4:ital,opsz,wght@1,8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/club.css">
+<script>document.documentElement.className += ' js';</script>
 </head>
-<body class="pg-journal">
+<body class="pg-journal has-hero">
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-  <div class="wrap">
-    <a class="badge-link" href="../" aria-label="Club Welli home"><img src="../assets/brand/badge-heritage.svg" alt="Club Welli" width="52" height="52"></a>
-    <nav class="nav" aria-label="Main">
-      <a class="ext" href="https://welli.health">Health</a>
+  <div class="hwrap">
+    <a class="brand" href="../" aria-label="Club Welli home"><img class="b-dark" src="../assets/brand/badge-heritage.svg" alt="" width="46" height="46"><img class="b-light" src="../assets/brand/badge-cream.svg" alt="" width="46" height="46"></a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a class="ext" href="https://welli.health" rel="noopener">Health</a>
       <a href="../mind/">Mind</a>
       <a href="../body/">Body</a>
       <a href="../social/">Social</a>
       <a href="../journal/" aria-current="page">Live Welli</a>
       <a href="../shop/">Shop</a>
+      <a class="nav-join" href="#join">Join the Welli List</a>
     </nav>
+    <a class="hcta" href="#join">Join</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
   </div>
 </header>
-<main>
-<section class="page-hero tone-powder">
-  <div class="wrap page-hero-grid">
-    <div>
-      <span class="eyebrow">Live Welli &middot; Editorial and storytelling</span>
-      <h1>Be curious about the life you are living.</h1>
-      <p class="accent">Good reading for a good life.</p>
-      <p class="lead">Live Welli is our open front door, for everyone, including people not ready to book or attend. Stories, research made clear and conversations about living well.</p>
-      <div class="cta-row"><a class="btn btn-heritage" href="#join">Join the Welli List</a></div>
-    </div>
-    <img src="../assets/photos/hike-couple.jpg" alt="Couple hiking together on a mountain trail">
+<main id="main">
+<section class="hero ">
+  <img class="hero-img" src="../assets/photos/journal-hero.jpg" srcset="../assets/photos/journal-hero-900.jpg 900w, ../assets/photos/journal-hero.jpg 2400w" sizes="(orientation: portrait) 140vh, 100vw" width="2400" height="1583" alt="Calm mountain lake with a mirror reflection" fetchpriority="high" decoding="async">
+  <div class="hero-scrim" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <span class="eyebrow">Live Welli &middot; Editorial and storytelling</span>
+    <h1>Be curious about the life you are living.</h1>
+    <p class="accent">Good reading for a good life.</p><p class="hero-sub">Live Welli is our open front door, for everyone, including people not ready to book or attend. Stories, research made clear and conversations about living well.</p>
+    <div class="btn-row"><a class="btn btn-ivory" href="#stories">Read the Journal</a><a class="btn btn-ivory-line" href="#join">Get The Welli Edit</a></div>
   </div>
-</section><section class="section ">
+</section>
+<section class="section journal" id="stories" aria-labelledby="st-h">
   <div class="wrap">
-    <span class="eyebrow">What you will find</span>
-    <h2>Read, listen and learn.</h2>
-    <div class="card-grid four"><article class="card"><h3>The Journal</h3><p>Articles, essays and personal stories.</p></article><article class="card"><h3>The Science</h3><p>Research broken down in plain language, clear about what is proven and what is still new.</p></article><article class="card"><h3>The Welli Edit</h3><p>Our newsletter of discoveries, good reads and upcoming events.</p></article><article class="card"><h3>The Library</h3><p>Books, podcasts and resources we love.</p></article><article class="card"><h3>Conversations</h3><p>Interviews with experts and interesting people.</p></article><article class="card"><h3>Guides</h3><p>Practical resources for living well.</p></article><article class="card"><h3>Recommendations</h3><p>Products, places and experiences we would send a friend to.</p></article><article class="card"><h3>Podcast</h3><p>A future Club Welli show. Stay tuned.</p></article></div>
+    <div class="sec-head reveal"><span class="eyebrow">The Journal</span><h2 id="st-h">Stories for a life well lived.</h2></div>
+    <div class="chips reveal" role="group" aria-label="Filter by topic"><button class="chip" type="button" aria-pressed="true" data-filter="all">All</button><button class="chip" type="button" aria-pressed="false" data-filter="mind-and-spirit">Mind and Spirit</button><button class="chip" type="button" aria-pressed="false" data-filter="rituals-and-recovery">Rituals and Recovery</button><button class="chip" type="button" aria-pressed="false" data-filter="trauma-and-healing">Trauma and Healing</button><button class="chip" type="button" aria-pressed="false" data-filter="energy-and-breath">Energy and Breath</button></div>
+    <div class="featured"><a class="feat-card reveal" href="../journal/why-trauma-memories-feel-like-now/" data-cat="trauma-and-healing"><div class="pc-img"><img src="../assets/photos/th-5.jpg" srcset="../assets/photos/th-5-900.jpg 900w, ../assets/photos/th-5.jpg 2400w" sizes="(max-width: 900px) 100vw, 58vw" width="2400" height="1600" alt="" loading="lazy" decoding="async"></div><div class="pc-text"><span class="mini">Trauma and Healing</span><h3>Why Trauma Memories Feel Like Now, and How the Brain Rewrites Them</h3><p>A trauma memory can feel like it is happening today. Scientists are learning how fear memories form, fade and update, and why safety is the key.</p><span class="meta">December 17, 2026 &middot; 3 min read</span></div></a><a class="feat-card reveal" href="../journal/the-body-keeps-score-it-can-also-let-go/" data-cat="trauma-and-healing"><div class="pc-img"><img src="../assets/photos/th-3.jpg" srcset="../assets/photos/th-3-900.jpg 900w, ../assets/photos/th-3.jpg 2400w" sizes="(max-width: 900px) 100vw, 58vw" width="2400" height="1600" alt="" loading="lazy" decoding="async"></div><div class="pc-text"><span class="mini">Trauma and Healing</span><h3>The Body Keeps Score. New Research Shows It Can Also Let Go.</h3><p>Trauma changes how the brain reads danger. New studies show those changes can shift with care, safety and the right help. Here is what researchers see.</p><span class="meta">December 8, 2026 &middot; 4 min read</span></div></a></div>
+    <div class="post-grid"><a class="post-card reveal" href="../journal/adults-need-play-too/" data-cat="mind-and-spirit"><div class="pc-img"><img src="../assets/photos/ms-1.jpg" srcset="../assets/photos/ms-1-900.jpg 900w, ../assets/photos/ms-1.jpg 2400w" sizes="(max-width: 700px) 100vw, 33vw" width="2400" height="1920" alt="" loading="lazy" decoding="async"></div><div class="pc-text"><span class="mini">Mind and Spirit</span><h3>Adults Need Recess Too: The Surprising Science of Play</h3><p>Play is not just for kids. A trial of 533 adults found simple playfulness exercises lifted well-being. Here is why grown ups may need more play.</p><span class="meta">December 18, 2026 &middot; 3 min read</span></div></a><a class="post-card reveal" href="../journal/sauna-science-finnish-studies/" data-cat="rituals-and-recovery"><div class="pc-img"><img src="../assets/photos/rr-5.jpg" srcset="../assets/photos/rr-5-900.jpg 900w, ../assets/photos/rr-5.jpg 2200w" sizes="(max-width: 700px) 100vw, 33vw" width="2200" height="1469" alt="" loading="lazy" decoding="async"></div><div class="pc-text"><span class="mini">Rituals and Recovery</span><h3>The Finnish Sauna Studies: What 20 Years of Sweat Revealed</h3><p>Finns who used the sauna 4 to 7 times a week had lower rates of heart death, dementia and stroke. Here is what the research shows and how to sweat safely.</p><span class="meta">November 29, 2026 &middot; 3 min read</span></div></a><a class="post-card reveal" href="../journal/reiki-and-energy-work-what-research-says/" data-cat="energy-and-breath"><div class="pc-img"><img src="../assets/photos/eb-5.jpg" srcset="../assets/photos/eb-5-900.jpg 900w, ../assets/photos/eb-5.jpg 2400w" sizes="(max-width: 700px) 100vw, 33vw" width="2400" height="1600" alt="" loading="lazy" decoding="async"></div><div class="pc-text"><span class="mini">Energy and Breath</span><h3>Reiki and Energy Work: An Honest Look at What the Research Says</h3><p>Reiki is now offered in hospitals and wellness spaces. Here is what trials and reviews show, where the evidence is thin, and how to try it after trauma.</p><span class="meta">November 20, 2026 &middot; 3 min read</span></div></a><a class="post-card reveal" href="../journal/mental-health-and-spiritual-health/" data-cat="mind-and-spirit"><div class="pc-img"><img src="../assets/photos/ms-6.jpg" srcset="../assets/photos/ms-6-900.jpg 900w, ../assets/photos/ms-6.jpg 2400w" sizes="(max-width: 700px) 100vw, 33vw" width="2400" height="1600" alt="" loading="lazy" decoding="async"></div><div class="pc-text"><span class="mini">Mind and Spirit</span><h3>Your Mind and Your Spirit Are Not Two Separate Rooms</h3><p>Big studies link spiritual life and community to lower rates of despair. Here is what the research shows about how mental and spiritual health connect.</p><span class="meta">November 11, 2026 &middot; 4 min read</span></div></a><a class="post-card reveal" href="../journal/loneliness-and-belonging/" data-cat="mind-and-spirit"><div class="pc-img"><img src="../assets/photos/ms-5.jpg" srcset="../assets/photos/ms-5-900.jpg 900w, ../assets/photos/ms-5.jpg 2400w" sizes="(max-width: 700px) 100vw, 33vw" width="2400" height="1800" alt="" loading="lazy" decoding="async"></div><div class="pc-text"><span class="mini">Mind and Spirit</span><h3>Belonging May Be the Most Underrated Health Habit You Have</h3><p>Loneliness is linked to about 100 deaths every hour, the WHO says. Here is what the research shows about belonging, and how to build more of it.</p><span class="meta">November 2, 2026 &middot; 3 min read</span></div></a><a class="post-card reveal" href="../journal/cold-plunge-science/" data-cat="rituals-and-recovery"><div class="pc-img"><img src="../assets/photos/rr-6.jpg" srcset="../assets/photos/rr-6-900.jpg 900w, ../assets/photos/rr-6.jpg 2000w" sizes="(max-width: 700px) 100vw, 33vw" width="2000" height="1250" alt="" loading="lazy" decoding="async"></div><div class="pc-text"><span class="mini">Rituals and Recovery</span><h3>Cold Water Raised Dopamine 250% in One Study. Here Is What It Means.</h3><p>Cold water can sharply raise dopamine and noradrenaline. A 2025 review of 11 trials adds nuance on stress, sleep and mood. Here is the real science.</p><span class="meta">October 24, 2026 &middot; 4 min read</span></div></a><a class="post-card reveal" href="../journal/childhood-stress-adult-health-aces/" data-cat="trauma-and-healing"><div class="pc-img"><img src="../assets/photos/th-5.jpg" srcset="../assets/photos/th-5-900.jpg 900w, ../assets/photos/th-5.jpg 2400w" sizes="(max-width: 700px) 100vw, 33vw" width="2400" height="1600" alt="" loading="lazy" decoding="async"></div><div class="pc-text"><span class="mini">Trauma and Healing</span><h3>Your Childhood Is Still in Your Body. Here Is What That Means.</h3><p>The famous ACE studies linked childhood hardship to adult disease decades later. Here is how stress gets under the skin, and what research says helps.</p><span class="meta">October 15, 2026 &middot; 3 min read</span></div></a><a class="post-card reveal" href="../journal/breathwork-science/" data-cat="rituals-and-recovery"><div class="pc-img"><img src="../assets/photos/rr-1.jpg" srcset="../assets/photos/rr-1-900.jpg 900w, ../assets/photos/rr-1.jpg 2400w" sizes="(max-width: 700px) 100vw, 33vw" width="2400" height="1600" alt="" loading="lazy" decoding="async"></div><div class="pc-text"><span class="mini">Rituals and Recovery</span><h3>Your Nervous System Has a Reset Button. It Is Your Breath.</h3><p>Five minutes of breathwork a day lifted mood in a Stanford trial. A review of trials links it to less stress. Here is what works and how to stay safe.</p><span class="meta">October 6, 2026 &middot; 3 min read</span></div></a><a class="post-card reveal" href="../journal/breathing-through-trauma-what-trials-show/" data-cat="energy-and-breath"><div class="pc-img"><img src="../assets/photos/eb-3.jpg" srcset="../assets/photos/eb-3-900.jpg 900w, ../assets/photos/eb-3.jpg 2400w" sizes="(max-width: 700px) 100vw, 33vw" width="2400" height="2012" alt="" loading="lazy" decoding="async"></div><div class="pc-text"><span class="mini">Energy and Breath</span><h3>Breathing Through Trauma: What the Veteran Trials Reveal</h3><p>Can breathwork help people with PTSD? Trials in veterans offer real hope and real limits. Here is what they found, and how to breathe with trauma in mind.</p><span class="meta">September 27, 2026 &middot; 4 min read</span></div></a></div>
+    <p class="empty-filter" hidden>No stories in this topic yet. More are on the way.</p>
   </div>
-</section><section class="section note-band"><div class="wrap"><p><b>Our promise.</b> Live Welli is for learning, not medical advice. Partner content and recommendations are always clearly labeled, and our recommendations are never for sale.</p></div></section><section class="section signup" id="join">
+</section>
+
+<section class="section covers tone-powder" aria-labelledby="cv-h">
   <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">What Live Welli covers</span><h2 id="cv-h">Read, listen and learn.</h2></div>
+    <ul class="cover-list reveal"><li><h3>The Journal</h3><p>Articles, essays and personal stories.</p></li><li><h3>The Science</h3><p>Research broken down in plain language, clear about what is proven and what is still new.</p></li><li><h3>The Welli Edit</h3><p>Our newsletter of discoveries, good reads and upcoming events.</p></li><li><h3>The Library</h3><p>Books, podcasts and resources we love.</p></li><li><h3>Conversations</h3><p>Interviews with experts and interesting people.</p></li><li><h3>Guides</h3><p>Practical resources for living well.</p></li><li><h3>Recommendations</h3><p>Products, places and experiences we would send a friend to.</p></li><li><h3>Podcast</h3><p>A future Club Welli show. Stay tuned.</p></li></ul>
+  </div>
+</section>
+<section class="note-band"><div class="wrap"><p><b>Our promise.</b> Live Welli is for learning, not medical advice. Partner content and recommendations are always clearly labeled, and our recommendations are never for sale.</p></div></section><section class="signup" id="join">
+  <div class="wrap reveal">
     <span class="eyebrow">The Welli List</span>
     <h2>Get The Welli Edit</h2>
     <p class="lead">Join the Welli List and the first issue lands in your inbox.</p>
@@ -56,33 +77,71 @@
     <p class="signup-note">Free. Stories, event news and first access to tickets.</p>
   </div>
 </section>
+<script>
+(function () {
+  var chips = document.querySelectorAll('.chips .chip'); if (!chips.length) return;
+  var cards = document.querySelectorAll('[data-cat]'), empty = document.querySelector('.empty-filter');
+  chips.forEach(function (c) { c.addEventListener('click', function () {
+    var f = c.getAttribute('data-filter'), n = 0;
+    chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
+    cards.forEach(function (el) { var show = f === 'all' || el.getAttribute('data-cat') === f; el.hidden = !show; if (show) { n++; el.classList.add('in'); } });
+    if (empty) empty.hidden = n > 0;
+  }); });
+})();
+</script>
 </main>
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <img src="../assets/brand/welli-ivory.svg" alt="Welli" width="180" height="77">
+        <img src="../assets/brand/welli-ivory.svg" alt="Welli" width="170" height="72">
         <p class="footer-motto">A life well lived.</p>
       </div>
       <nav aria-label="Footer">
         <a href="https://welli.health">Welli Health</a><a href="../mind/">Welli Mind</a><a href="../body/">Welli Body</a><a href="../social/">Welli Social</a><a href="../journal/">Live Welli</a><a href="../shop/">Welli Shop</a>
       </nav>
     </div>
-    <p class="fine">Starting in Park City, Heber Valley and greater Salt Lake City. Wellness practices complement clinical care; they never replace it. Medical care is offered only through Welli Health, and clinical information is never shared with our other programs without your consent. &copy; 2026 Club Welli. All rights reserved.</p>
+    <p class="fine">Starting in Park City, Heber Valley and greater Salt Lake City. Wellness practices complement clinical care; they never replace it. Medical care is offered only through Welli Health, and clinical information is never shared with our other programs without your consent. &copy; 2026 Club Welli. All rights reserved. <a href="../assets/photos/CREDITS.md">Photo credits</a>.</p>
   </div>
 </footer>
 <script>
-document.querySelectorAll('form.signup-form').forEach(function (f) {
-  f.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var email = f.querySelector('input[type=email]').value.trim(); if (!email) return;
-    var id = f.getAttribute('data-kit-form');
-    var done = function () { f.outerHTML = '<p class="signup-done">Thank you. You are on the Welli List.</p>'; };
-    if (!id) return done();
-    var body = new FormData(); body.append('email_address', email);
-    fetch('https://app.kit.com/forms/' + id + '/subscriptions', { method: 'POST', body: body, mode: 'no-cors' }).then(done, done);
+(function () {
+  var d = document.documentElement, h = document.querySelector('.site-header');
+  function onScroll() { if (h) h.classList.toggle('scrolled', window.scrollY > 40); }
+  onScroll(); window.addEventListener('scroll', onScroll, {passive: true});
+  var btn = document.querySelector('.menu-btn');
+  if (btn) btn.addEventListener('click', function () {
+    var open = d.classList.toggle('menu-open'); btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Close' : 'Menu';
   });
-});
+  document.querySelectorAll('.nav a').forEach(function (a) { a.addEventListener('click', function () { d.classList.remove('menu-open'); if (btn) { btn.setAttribute('aria-expanded', 'false'); btn.textContent = 'Menu'; } }); });
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = [].slice.call(document.querySelectorAll('.reveal'));
+  if (reduce) { els.forEach(function (e) { e.classList.add('in'); }); }
+  else {
+    var ticking = false;
+    var check = function () {
+      ticking = false; var h = window.innerHeight * 0.94;
+      els = els.filter(function (e) { var r = e.getBoundingClientRect(); if (r.top < h) { e.classList.add('in'); return false; } return true; });
+      if (!els.length) { window.removeEventListener('scroll', onS); window.removeEventListener('resize', onS); }
+    };
+    var onS = function () { if (!ticking) { ticking = true; requestAnimationFrame(check); } };
+    window.addEventListener('scroll', onS, {passive: true}); window.addEventListener('resize', onS);
+    requestAnimationFrame(function () { requestAnimationFrame(check); });
+    setTimeout(check, 400);
+  }
+  document.querySelectorAll('form.signup-form').forEach(function (f) {
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = f.querySelector('input[type=email]').value.trim(); if (!email) return;
+      var id = f.getAttribute('data-kit-form'), msg = f.getAttribute('data-done') || 'Thank you. You are on the Welli List.';
+      var done = function () { var p = document.createElement('p'); p.className = 'signup-done'; p.textContent = msg; f.replaceWith(p); };
+      if (!id) return done();
+      var body = new FormData(); body.append('email_address', email);
+      fetch('https://app.kit.com/forms/' + id + '/subscriptions', { method: 'POST', body: body, mode: 'no-cors' }).then(done, done);
+    });
+  });
+})();
 </script>
 </body>
 </html>

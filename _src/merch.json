@@ -1,0 +1,245 @@
+{
+  "_readme": "Welli Shop data. Each product gets a page at shop/<slug>/. To add a colorway or logo placement, add an entry to that product's images list: file is a JPEG in assets/merch, label is the alt text and caption, colorway and placement are optional and drive the swatches and placement chips. Add new colorway names to swatches with a hex color for the swatch dot. The first image is the default shown in the shop grid. Run python3 _src/build.py after editing.",
+  "categories": [
+    {
+      "slug": "layers",
+      "name": "Layers",
+      "blurb": "Soft crews and zips for the trail, the table and everything between."
+    },
+    {
+      "slug": "hats",
+      "name": "Hats and accessories",
+      "blurb": "Caps with the Welli marks, with more to carry and keep on the way."
+    }
+  ],
+  "swatches": {
+    "Oatmeal": "#E6DCCB",
+    "Mahogany": "#5A2E27",
+    "Navy": "#1F2A44",
+    "Cadet Blue": "#5F7F9E",
+    "White and Navy": "#F4F2EE",
+    "Navy Blue": "#1F2A44",
+    "Stellar Blue": "#3E5F93",
+    "Skyline Blue": "#9DB5D3",
+    "Heather Gray": "#A9A9A6",
+    "Dark Moss": "#4B5240",
+    "Vintage Indigo": "#3B4A6B",
+    "Toasted Oat": "#CDB894",
+    "Evergreen": "#2F4A3C",
+    "Griffin": "#6E6E6A",
+    "True Navy": "#1C2438",
+    "Bright White": "#F4F3EF",
+    "Jungle Green": "#3E5A45"
+  },
+  "products": [
+    {
+      "slug": "dreamglow-crewneck",
+      "name": "DreamGlow Crewneck",
+      "brand": "Welli x Rhone",
+      "category": "layers",
+      "description": "A soft women's crewneck with the Welli mark, made for slow mornings and long walks.",
+      "story": "This is the sweater you reach for on the way out the door. Wear it on a cool trail, at a long dinner or on the slow morning after.",
+      "materials": "Made with Rhone. Washed cotton feel with premium embroidery. Final fabric, fit and thread colors may change before launch.",
+      "images": [
+        {
+          "file": "crew-women-chest.jpg",
+          "label": "Oatmeal crewneck with the welli wordmark across the chest",
+          "colorway": "Oatmeal",
+          "placement": "Wordmark across the chest"
+        },
+        {
+          "file": "crew-women-left.jpg",
+          "label": "Oatmeal crewneck with a small W on the left chest",
+          "colorway": "Oatmeal",
+          "placement": "Small W, left chest"
+        },
+        {
+          "file": "womens-crewneck-skyline-blue-welli-chest.jpg",
+          "label": "Skyline Blue crewneck with the welli wordmark in heritage blue across the chest",
+          "colorway": "Skyline Blue",
+          "placement": "Wordmark across the chest"
+        },
+        {
+          "file": "womens-crewneck-heather-gray-welli-chest.jpg",
+          "label": "Heather Gray crewneck with the welli wordmark in heritage blue across the chest",
+          "colorway": "Heather Gray",
+          "placement": "Wordmark across the chest"
+        },
+        {
+          "file": "womens-crewneck-navy-welli-chest.jpg",
+          "label": "Navy Blue crewneck with the welli wordmark in ivory across the chest",
+          "colorway": "Navy Blue",
+          "placement": "Wordmark across the chest"
+        }
+      ],
+      "credit": "Made with Rhone"
+    },
+    {
+      "slug": "dreamglow-track-half-zip",
+      "name": "DreamGlow Track Half Zip",
+      "brand": "Welli x Rhone",
+      "category": "layers",
+      "description": "A women's half zip with an ivory W on the chest. Easy to move in, easy to wear all day.",
+      "story": "Made for the run club warm up and the coffee after. A clean half zip with a small ivory W that says just enough.",
+      "materials": "Made with Rhone. Soft stretch knit with premium embroidery. Final fabric, fit and thread colors may change before launch.",
+      "images": [
+        {
+          "file": "halfzip-women-left.jpg",
+          "label": "Mahogany half zip with an ivory W on the chest",
+          "colorway": "Mahogany",
+          "placement": "Small W, left chest"
+        },
+        {
+          "file": "womens-track-half-zip-navy-w-chest.jpg",
+          "label": "Navy Blue half zip with an ivory W on the left chest",
+          "colorway": "Navy Blue",
+          "placement": "Small W, left chest"
+        },
+        {
+          "file": "womens-track-half-zip-stellar-blue-w-chest.jpg",
+          "label": "Stellar Blue half zip with an ivory W on the left chest",
+          "colorway": "Stellar Blue",
+          "placement": "Small W, left chest"
+        }
+      ],
+      "credit": "Made with Rhone"
+    },
+    {
+      "slug": "dreamstate-sport-quarter-zip",
+      "name": "DreamState Sport Quarter Zip",
+      "brand": "Welli x Rhone",
+      "category": "layers",
+      "description": "A men's sport zip with an ivory W on the left chest, light enough for a cool morning run.",
+      "story": "A light layer for early miles and late walks. Throw it on before the run and keep it on for the hang after.",
+      "materials": "Made with Rhone. Light performance knit with premium embroidery. Final fabric, fit and thread colors may change before launch.",
+      "images": [
+        {
+          "file": "sportzip-men-left.jpg",
+          "label": "Navy sport quarter zip with an ivory W on the left chest",
+          "colorway": "Navy",
+          "placement": "Small W, left chest"
+        },
+        {
+          "file": "mens-sport-zip-dark-moss-w-chest.jpg",
+          "label": "Dark Moss sport quarter zip with an ivory W on the left chest",
+          "colorway": "Dark Moss",
+          "placement": "Small W, left chest"
+        },
+        {
+          "file": "mens-sport-zip-vintage-indigo-w-chest.jpg",
+          "label": "Vintage Indigo sport quarter zip with an ivory W on the left chest",
+          "colorway": "Vintage Indigo",
+          "placement": "Small W, left chest"
+        },
+        {
+          "file": "mens-sport-zip-toasted-oat-w-chest.jpg",
+          "label": "Toasted Oat sport quarter zip with a heritage blue W on the left chest",
+          "colorway": "Toasted Oat",
+          "placement": "Small W, left chest"
+        }
+      ],
+      "credit": "Made with Rhone"
+    },
+    {
+      "slug": "founders-golf-quarter-zip",
+      "name": "Founders Golf Quarter Zip",
+      "brand": "Welli x Rhone",
+      "category": "layers",
+      "description": "A men's golf zip with a heritage blue W on the left chest. Sharp on the course, easy at dinner.",
+      "story": "Named for our first guests. A polished quarter zip that works on the course, at the table and on the drive home.",
+      "materials": "Made with Rhone. Smooth knit with premium embroidery. Final fabric, fit and thread colors may change before launch.",
+      "images": [
+        {
+          "file": "golfzip-men-left.jpg",
+          "label": "Cadet blue golf quarter zip with a heritage blue W on the left chest",
+          "colorway": "Cadet Blue",
+          "placement": "Small W, left chest"
+        },
+        {
+          "file": "mens-golf-zip-evergreen-w-chest.jpg",
+          "label": "Evergreen golf quarter zip with an ivory W on the left chest",
+          "colorway": "Evergreen",
+          "placement": "Small W, left chest"
+        },
+        {
+          "file": "mens-golf-zip-griffin-w-chest.jpg",
+          "label": "Griffin golf quarter zip with a heritage blue W on the left chest",
+          "colorway": "Griffin",
+          "placement": "Small W, left chest"
+        },
+        {
+          "file": "mens-golf-zip-true-navy-w-chest.jpg",
+          "label": "True Navy golf quarter zip with an ivory W on the left chest",
+          "colorway": "True Navy",
+          "placement": "Small W, left chest"
+        },
+        {
+          "file": "mens-golf-zip-true-navy-seal-cornflower-chest.jpg",
+          "label": "True Navy golf quarter zip with a cornflower Club Welli seal on the left chest",
+          "colorway": "True Navy",
+          "placement": "Club Welli seal, left chest"
+        },
+        {
+          "file": "mens-golf-zip-bright-white-seal-chest.jpg",
+          "label": "Bright White golf quarter zip with a heritage blue Club Welli seal on the left chest",
+          "colorway": "Bright White",
+          "placement": "Club Welli seal, left chest"
+        }
+      ],
+      "credit": "Made with Rhone"
+    },
+    {
+      "slug": "peak-hat",
+      "name": "Peak Hat",
+      "brand": "Welli x Rhone",
+      "category": "hats",
+      "description": "An everyday cap with the Welli marks. Choose the W monogram or the round Club Welli seal.",
+      "story": "For sunny trail days, cold plunge mornings and bad hair days. Pick the mark that feels like you.",
+      "materials": "Made with Rhone. Structured cap with a breathable crown and premium embroidery. Final fabric and thread colors may change before launch.",
+      "images": [
+        {
+          "file": "hat-w.jpg",
+          "label": "White cap with a navy brim and the W monogram",
+          "colorway": "White and Navy",
+          "placement": "W monogram"
+        },
+        {
+          "file": "hat-badge.jpg",
+          "label": "White cap with a navy brim and the round Club Welli seal",
+          "colorway": "White and Navy",
+          "placement": "Club Welli seal"
+        },
+        {
+          "file": "peak-hat-jungle-green-w-front.jpg",
+          "label": "Jungle Green cap with an ivory W on the front",
+          "colorway": "Jungle Green",
+          "placement": "W monogram"
+        },
+        {
+          "file": "peak-hat-jungle-green-seal-front.jpg",
+          "label": "Jungle Green cap with an ivory Club Welli seal on the front",
+          "colorway": "Jungle Green",
+          "placement": "Club Welli seal"
+        }
+      ],
+      "credit": "Made with Rhone"
+    }
+  ],
+  "coming_soon": [
+    {
+      "name": "Tote bag",
+      "brand": "Welli",
+      "category": "hats"
+    },
+    {
+      "name": "Water bottle",
+      "brand": "Welli",
+      "category": "hats"
+    },
+    {
+      "name": "Intention journal",
+      "brand": "Welli",
+      "category": "hats"
+    }
+  ]
+}
