@@ -4,7 +4,7 @@ date: 2027-01-10
 cornerstone: no
 category: Mind and Spirit
 description: Rituals helped people grieve in a set of experiments, even people who did not believe in them. Here is the psychology of ritual and how to build your own.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: hands lighting candle evening calm
 ---
 

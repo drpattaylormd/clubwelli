@@ -4,7 +4,7 @@ date: 2026-12-26
 cornerstone: no
 category: Mind and Spirit
 description: Gratitude is often brushed off as fluffy. But trials and a 2024 study of 49,000 nurses suggest it may matter for mood and even lifespan. Here is how.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: woman writing journal coffee window morning
 ---
 

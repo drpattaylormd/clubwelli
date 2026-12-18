@@ -4,7 +4,7 @@ date: 2026-10-24
 cornerstone: yes
 category: Rituals and Recovery
 description: Cold water can sharply raise dopamine and noradrenaline. A 2025 review of 11 trials adds nuance on stress, sleep and mood. Here is the real science.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: woman cold plunge tub snow morning
 ---
 

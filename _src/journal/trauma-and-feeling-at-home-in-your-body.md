@@ -4,7 +4,7 @@ date: 2027-01-14
 cornerstone: no
 category: Trauma and Healing
 description: Trauma can change how you feel inside your own skin. New research on the body, the insula and the sense of self explores how that bond can be rebuilt.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: woman stretching barefoot grass sunrise
 ---
 

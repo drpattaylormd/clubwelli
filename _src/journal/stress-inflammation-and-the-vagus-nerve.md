@@ -4,7 +4,7 @@ date: 2026-12-25
 cornerstone: no
 category: Energy and Breath
 description: Trauma and long-term stress are linked to higher inflammation. Here is what studies show, and how the vagus nerve and slow breathing fit into the story.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: woman deep breath lake dawn
 ---
 

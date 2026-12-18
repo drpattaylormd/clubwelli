@@ -4,7 +4,7 @@ date: 2027-01-15
 cornerstone: no
 category: Trauma and Healing
 description: A 22-year study tied PTSD symptoms to higher type 2 diabetes risk. A veterans study found easing PTSD was linked to lower risk. Here is the research.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: woman cooking healthy meal kitchen
 ---
 

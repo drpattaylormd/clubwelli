@@ -4,7 +4,7 @@ date: 2026-12-19
 cornerstone: no
 category: Trauma and Healing
 description: Allostatic load is the wear and tear long-term stress leaves on the body. Here is what it is, why it is linked to lifespan, and why it may be changeable.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: tired woman city commute window
 ---
 

@@ -4,7 +4,7 @@ date: 2026-12-08
 cornerstone: yes
 category: Trauma and Healing
 description: Trauma changes how the brain reads danger. New studies show those changes can shift with care, safety and the right help. Here is what researchers see.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: woman resting calm sunlight window
 ---
 

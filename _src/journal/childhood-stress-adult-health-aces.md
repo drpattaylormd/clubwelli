@@ -4,7 +4,7 @@ date: 2026-10-15
 cornerstone: yes
 category: Trauma and Healing
 description: The famous ACE studies linked childhood hardship to adult disease decades later. Here is how stress gets under the skin, and what research says helps.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: father child walking beach sunset
 ---
 

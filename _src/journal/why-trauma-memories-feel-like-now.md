@@ -4,7 +4,7 @@ date: 2026-12-17
 cornerstone: yes
 category: Trauma and Healing
 description: A trauma memory can feel like it is happening today. Scientists are learning how fear memories form, fade and update, and why safety is the key.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: man looking out window rain
 ---
 

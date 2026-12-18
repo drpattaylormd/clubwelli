@@ -4,7 +4,7 @@ date: 2026-12-21
 cornerstone: no
 category: Energy and Breath
 description: Polyvagal theory shapes how many people talk about trauma and safety. Here is what it claims, why scientists debate it, and what vagal research shows.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: woman sitting calm by river
 ---
 

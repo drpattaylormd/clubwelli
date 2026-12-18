@@ -645,7 +645,7 @@ def post_page(p, posts):
     related += [x for x in posts if x is not p and x not in related]
     related = related[:3]
     ph = PHOTOS[p["photo"]]
-    authors = [a.strip() for a in re.split(r"\s+and\s+|,", p["author"]) if a.strip()]
+    authors = ["Remi Rae", "Dr. Pat Taylor"] if "Club Welli Founders" in p["author"] else [a.strip() for a in re.split(r"\s+and\s+|,", p["author"]) if a.strip()]
     ld = {
         "@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["description"],
         "datePublished": p["date"].isoformat(), "dateModified": p["date"].isoformat(),

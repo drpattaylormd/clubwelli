@@ -4,7 +4,7 @@ date: 2027-01-16
 cornerstone: no
 category: Trauma and Healing
 description: Large studies link PTSD and childhood trauma to a higher risk of autoimmune disease. Here is what the research shows, what it cannot prove, and why.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: woman hand on chest calm
 ---
 

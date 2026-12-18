@@ -4,7 +4,7 @@ date: 2027-01-08
 cornerstone: no
 category: Trauma and Healing
 description: Two states now run regulated psilocybin programs. Here is what early studies show about who goes, what they report, and the safety questions that remain.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: forest trail morning light pines
 ---
 

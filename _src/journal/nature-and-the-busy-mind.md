@@ -4,7 +4,7 @@ date: 2027-01-01
 cornerstone: no
 category: Mind and Spirit
 description: A study of 20,000 people found a sweet spot of 120 minutes a week in nature. Here is what time outside may do for rumination, loneliness and mood.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: woman hiking aspen trail autumn Utah
 ---
 

@@ -4,7 +4,7 @@ date: 2027-01-11
 cornerstone: no
 category: Trauma and Healing
 description: Several large studies link PTSD to a higher risk of dementia later in life. Here is what the research shows, where it is mixed, and why it may be hopeful.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: older couple walking autumn park
 ---
 

@@ -4,7 +4,7 @@ date: 2027-01-13
 cornerstone: no
 category: Trauma and Healing
 description: In trauma research, the bond between a person and their therapist keeps showing up as a key ingredient. Here is what studies say about trust and healing.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: two women talking warmly sofa
 ---
 

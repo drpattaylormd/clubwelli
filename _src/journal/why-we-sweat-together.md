@@ -4,7 +4,7 @@ date: 2027-01-06
 cornerstone: no
 category: Rituals and Recovery
 description: Doing hard things in sync with others may raise feel good chemicals and bond strangers fast. Here is the science behind social wellness rituals.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: friends laughing sauna towels wooden bench
 ---
 

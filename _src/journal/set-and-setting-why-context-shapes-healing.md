@@ -4,7 +4,7 @@ date: 2027-01-12
 cornerstone: no
 category: Trauma and Healing
 description: Mindset and surroundings shape how a deep experience unfolds. Here is what research on set and setting reveals about safety, context and trauma healing.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: cozy quiet room soft light plants
 ---
 

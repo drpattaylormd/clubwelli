@@ -4,7 +4,7 @@ date: 2027-01-04
 cornerstone: no
 category: Mind and Spirit
 description: Large studies link a strong sense of purpose with longer life and later dementia onset. Here is what the data says and how to find more purpose.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: older woman gardening smiling morning light
 ---
 

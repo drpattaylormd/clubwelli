@@ -4,7 +4,7 @@ date: 2026-11-29
 cornerstone: yes
 category: Rituals and Recovery
 description: Finns who used the sauna 4 to 7 times a week had lower rates of heart death, dementia and stroke. Here is what the research shows and how to sweat safely.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: wooden sauna steam people relaxing
 ---
 

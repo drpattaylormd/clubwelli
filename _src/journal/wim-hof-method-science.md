@@ -4,7 +4,7 @@ date: 2027-01-09
 cornerstone: no
 category: Rituals and Recovery
 description: In a 2014 study, people trained in Wim Hof breathing and cold had a calmer immune response to a toxin. Here is what that study and later research show.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: man breathing frozen lake winter sunrise
 ---
 

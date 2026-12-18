@@ -4,7 +4,7 @@ date: 2026-11-02
 cornerstone: yes
 category: Mind and Spirit
 description: Loneliness is linked to about 100 deaths every hour, the WHO says. Here is what the research shows about belonging, and how to build more of it.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: friends laughing around campfire mountains
 ---
 

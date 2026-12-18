@@ -4,7 +4,7 @@ date: 2026-11-20
 cornerstone: yes
 category: Energy and Breath
 description: Reiki is now offered in hospitals and wellness spaces. Here is what trials and reviews show, where the evidence is thin, and how to try it after trauma.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: hands resting gently shoulders calm room
 ---
 

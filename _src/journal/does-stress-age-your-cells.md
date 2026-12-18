@@ -4,7 +4,7 @@ date: 2026-12-27
 cornerstone: no
 category: Trauma and Healing
 description: Early studies suggested stress could age cells by a decade. Newer research on telomeres and aging clocks gives a more careful picture of stress and aging.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: older woman smiling hiking trail
 ---
 

@@ -4,7 +4,7 @@ date: 2026-12-24
 cornerstone: no
 category: Rituals and Recovery
 description: Warming your body an hour or two before bed may help you fall asleep faster. Here is the science of heat, body temperature and sleep, and where sauna fits.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: woman relaxing warm bath evening candles
 ---
 

@@ -4,7 +4,7 @@ date: 2026-12-22
 cornerstone: no
 category: Mind and Spirit
 description: Flow is that lost in it feeling when time disappears. A 2024 study of 9,000 twins linked it with lower risk of depression and anxiety. Here is how.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: woman rock climbing focused sunny
 ---
 

@@ -4,7 +4,7 @@ date: 2026-09-27
 cornerstone: yes
 category: Energy and Breath
 description: Can breathwork help people with PTSD? Trials in veterans offer real hope and real limits. Here is what they found, and how to breathe with trauma in mind.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: man breathing calm outdoors morning
 ---
 

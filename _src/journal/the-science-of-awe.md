@@ -4,7 +4,7 @@ date: 2027-01-07
 cornerstone: no
 category: Mind and Spirit
 description: Awe walks, giant trees and night skies. New research suggests awe may quiet worry and pull us toward others. Here is what the studies really show.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: person looking at starry sky mountains
 ---
 

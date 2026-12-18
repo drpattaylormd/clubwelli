@@ -4,7 +4,7 @@ date: 2027-01-05
 cornerstone: no
 category: Trauma and Healing
 description: In trauma research, the work after a big experience may matter as much as the experience itself. Here is what science says about integration.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: woman journaling morning coffee window
 ---
 

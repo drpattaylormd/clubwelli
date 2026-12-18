@@ -4,7 +4,7 @@ date: 2026-12-29
 cornerstone: no
 category: Mind and Spirit
 description: In a 2023 trial, an 8 week mindfulness course matched a first line anxiety drug. Here is what the study found, what it did not, and how to start.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: man meditating sunrise wooden deck mountains
 ---
 

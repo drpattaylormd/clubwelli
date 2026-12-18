@@ -4,7 +4,7 @@ date: 2026-12-20
 cornerstone: no
 category: Rituals and Recovery
 description: Contrast therapy swaps sauna heat for cold water and back. Here is what research says about recovery, how the cycle may work and how to do it safely.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: people sauna cold plunge outdoor winter
 ---
 

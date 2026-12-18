@@ -4,7 +4,7 @@ date: 2026-12-18
 cornerstone: no
 category: Mind and Spirit
 description: Play is not just for kids. A trial of 533 adults found simple playfulness exercises lifted well-being. Here is why grown ups may need more play.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: adults laughing snowball fight mountain
 ---
 

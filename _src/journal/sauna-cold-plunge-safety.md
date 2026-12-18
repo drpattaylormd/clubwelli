@@ -4,7 +4,7 @@ date: 2026-12-28
 cornerstone: no
 category: Rituals and Recovery
 description: Heat and cold are powerful. Half of sauna deaths in one Finnish review involved alcohol. Here are the research backed rules for sauna and cold plunge.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: friends beside cold plunge tub
 ---
 

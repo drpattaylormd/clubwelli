@@ -4,7 +4,7 @@ date: 2026-12-23
 cornerstone: no
 category: Trauma and Healing
 description: Young brains learn fast, then the windows close. New lab studies explore whether those windows can reopen, and what that could mean for trauma healing.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: hiker sunrise mountain ridge alone
 ---
 

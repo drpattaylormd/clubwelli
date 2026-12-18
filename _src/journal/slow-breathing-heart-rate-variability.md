@@ -4,7 +4,7 @@ date: 2026-12-31
 cornerstone: no
 category: Rituals and Recovery
 description: Slow breathing raised heart rate variability in a review of 223 studies. Here is what HRV is, why it matters for stress and how to practice slow breathing.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: man sitting calm breathing smartwatch outdoors
 ---
 

@@ -4,7 +4,7 @@ date: 2026-10-06
 cornerstone: yes
 category: Rituals and Recovery
 description: Five minutes of breathwork a day lifted mood in a Stanford trial. A review of trials links it to less stress. Here is what works and how to stay safe.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: woman breathing deeply eyes closed outdoors
 ---
 

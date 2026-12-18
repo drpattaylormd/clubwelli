@@ -4,7 +4,7 @@ date: 2027-01-03
 cornerstone: no
 category: Rituals and Recovery
 description: Singing bowls were linked to less tension and lower heart rate in small studies. A 2025 review weighs the evidence on what sound baths can do.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: people lying on mats singing bowls
 ---
 

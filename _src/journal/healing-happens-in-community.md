@@ -4,7 +4,7 @@ date: 2026-12-30
 cornerstone: no
 category: Trauma and Healing
 description: Trauma often happens in isolation. Research links support and belonging to how people recover. Here is what studies show, and what they do not.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: support group circle chairs talking
 ---
 

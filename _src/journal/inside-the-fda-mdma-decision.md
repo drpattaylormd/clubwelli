@@ -4,7 +4,7 @@ date: 2027-01-02
 cornerstone: no
 category: Trauma and Healing
 description: In 2024 the FDA declined to approve MDMA-assisted therapy for PTSD. Here is what happened, what has changed since, and what it reveals about trauma care.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: veteran man reflecting outdoors bench
 ---
 

@@ -4,7 +4,7 @@ date: 2026-11-11
 cornerstone: yes
 category: Mind and Spirit
 description: Big studies link spiritual life and community to lower rates of despair. Here is what the research shows about how mental and spiritual health connect.
-author: Remi Rae and Dr. Pat Taylor
+author: Remi + Pat, Club Welli Founders
 image_query: group sitting circle mountain sunset
 ---
 
