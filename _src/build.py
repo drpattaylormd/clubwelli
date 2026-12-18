@@ -614,8 +614,7 @@ def journal_index(posts):
     covers = "".join(f'<li><h3>{t}</h3><p>{d}</p></li>' for t, d in JOURNAL_COVERS)
     return hero(r, "journal-hero", "Calm mountain lake with a mirror reflection", "Live Welli &middot; Editorial and storytelling", "Be curious about the life you are living.",
         "Live Welli is our open front door, for everyone, including people not ready to book or attend. Stories, research made clear and conversations about living well.",
-        "Good reading for a good life.", ctas=[("#stories", "Read the Journal", "ivory"), ("#join", "Get The Welli Edit", "ivory-line")],
-        mark=f'<img class="hero-seal" src="{r}assets/brand/live-seal-white.png" alt="Live Welli" width="72" height="72">\n    ') + f'''
+        "Good reading for a good life.", ctas=[("#stories", "Read the Journal", "ivory"), ("#join", "Get The Welli Edit", "ivory-line")]) + f'''
 <section class="section journal" id="stories" aria-labelledby="st-h">
   <div class="wrap">
     {sec_head("The Journal", "Stories for a life well lived.", "", False, "st-h")}
