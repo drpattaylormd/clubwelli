@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Welli Shop | Made for living</title>
+<meta name="description" content="Layers and caps with the Welli mark. The first collection is on the way.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F7F2E8">
+<meta property="og:title" content="The Welli Shop | Made for living">
+<meta property="og:description" content="Layers and caps with the Welli mark. The first collection is on the way.">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/club.css">
+</head>
+<body class="theme-ivory">
+<header class="site-header">
+  <div class="wrap">
+    <a class="badge-link" href="../" aria-label="Welli home"><img src="../assets/brand/badge-heritage.svg" alt="Club Welli" width="52" height="52"></a>
+    <nav class="nav" aria-label="Main">
+      <a class="ext" href="https://welli.health">Health</a>
+      <a href="../method/">Method</a>
+      <a href="../club/">Club</a>
+      <a href="../journal/">Journal</a>
+      <a href="../shop/" aria-current="page">Shop</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-hero tone-cornflower">
+  <div class="wrap page-hero-grid">
+    <div>
+      <span class="eyebrow">The Welli Shop</span>
+      <h1>Made for living.</h1>
+      <p class="lead">Soft, well-made layers and caps with the Welli mark, for the run, the dinner, the trip and the slow morning after. The first collection is on the way.</p>
+      <div class="cta-row"><a class="btn btn-heritage" href="#join">Join the Welli List</a></div>
+    </div>
+    <img src="../assets/photos/hike-group.jpg" alt="Friends together on a trail">
+  </div>
+</section>
+<section class="section" aria-labelledby="col-h">
+  <div class="wrap">
+    <span class="eyebrow">First look</span>
+    <h2 id="col-h">The first collection</h2>
+    <p class="lead">Early previews. Final colors, fits and embroidery may change before launch.</p>
+    <div class="merch-grid"><figure class="merch"><img src="../assets/merch/crew-women-chest.jpg" alt="Women's crewneck with the welli wordmark across the chest." loading="lazy"><figcaption><b>DreamGlow Crewneck, Oatmeal</b><span>Coming soon</span></figcaption></figure><figure class="merch"><img src="../assets/merch/crew-women-left.jpg" alt="Women's crewneck with a small W on the left chest." loading="lazy"><figcaption><b>DreamGlow Crewneck, Oatmeal</b><span>Coming soon</span></figcaption></figure><figure class="merch"><img src="../assets/merch/halfzip-women-left.jpg" alt="Women's half zip with an ivory W on the left chest." loading="lazy"><figcaption><b>DreamGlow Track Half Zip, Mahogany</b><span>Coming soon</span></figcaption></figure><figure class="merch"><img src="../assets/merch/sportzip-men-left.jpg" alt="Men's sport zip with an ivory W on the left chest." loading="lazy"><figcaption><b>DreamState Sport Quarter Zip, Navy</b><span>Coming soon</span></figcaption></figure><figure class="merch"><img src="../assets/merch/golfzip-men-left.jpg" alt="Men's golf zip with a heritage blue W on the left chest." loading="lazy"><figcaption><b>Founders Golf Quarter Zip, Cadet Blue</b><span>Coming soon</span></figcaption></figure><figure class="merch"><img src="../assets/merch/hat-w.jpg" alt="Cap with the W monogram." loading="lazy"><figcaption><b>Peak Hat, W</b><span>Coming soon</span></figcaption></figure><figure class="merch"><img src="../assets/merch/hat-badge.jpg" alt="Cap with the round Club Welli badge." loading="lazy"><figcaption><b>Peak Hat, Club Welli badge</b><span>Coming soon</span></figcaption></figure></div>
+  </div>
+</section>
+<section class="section signup" id="join">
+  <div class="wrap">
+    <span class="eyebrow">The Welli List</span>
+    <h2>Be first for the first drop</h2>
+    <p class="lead">Join the Welli List for early access when the collection goes live.</p>
+    <form class="signup-form" data-kit-form="10350931"><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-ivory" type="submit">Get early access</button></form>
+    <p class="signup-note">Free. Stories, discoveries, event news and first access to tickets.</p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="../assets/brand/welli-ivory.svg" alt="Welli" width="180" height="77">
+        <p class="footer-motto">A life well lived.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="https://welli.health">Welli Health</a><a href="../method/">Welli Method</a><a href="../club/">Club Welli</a><a href="../journal/">Live Welli</a><a href="../shop/">Shop</a>
+      </nav>
+    </div>
+    <p class="fine">Starting in Park City, Heber Valley and greater Salt Lake City. Wellness practices and coaching complement clinical care; they never replace it. Clinical care is offered only through Welli Health. &copy; 2026 Welli. All rights reserved.</p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('form.signup-form').forEach(function (f) {
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = f.querySelector('input[type=email]').value.trim(); if (!email) return;
+    var id = f.getAttribute('data-kit-form');
+    var done = function () { f.outerHTML = '<p class="signup-done">Thank you. You are on the Welli List.</p>'; };
+    if (!id) return done();
+    var body = new FormData(); body.append('email_address', email);
+    fetch('https://app.kit.com/forms/' + id + '/subscriptions', { method: 'POST', body: body, mode: 'no-cors' }).then(done, done);
+  });
+});
+</script>
+</body>
+</html>
