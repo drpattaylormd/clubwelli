@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welli Mind | Club Welli</title>
+<meta name="description" content="Shift Sessions with Remi, coaching, breathwork and meditation.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F7F2E8">
+<meta property="og:title" content="Welli Mind | Club Welli">
+<meta property="og:description" content="Shift Sessions with Remi, coaching, breathwork and meditation.">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@1,8..60,400;1,8..60,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/club.css">
+</head>
+<body class="pg-mind">
+<header class="site-header">
+  <div class="wrap">
+    <a class="badge-link" href="../" aria-label="Club Welli home"><img src="../assets/brand/badge-heritage.svg" alt="Club Welli" width="52" height="52"></a>
+    <nav class="nav" aria-label="Main">
+      <a class="ext" href="https://welli.health">Health</a>
+      <a href="../mind/" aria-current="page">Mind</a>
+      <a href="../body/">Body</a>
+      <a href="../social/">Social</a>
+      <a href="../journal/">Live Welli</a>
+      <a href="../shop/">Shop</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-hero tone-powder">
+  <div class="wrap page-hero-grid">
+    <div>
+      <span class="eyebrow">Welli Mind &middot; Emotional well-being</span>
+      <h1>Make space for who you are becoming.</h1>
+      <p class="accent">A little less fixing. A little more living.</p>
+      <p class="lead">Living well does not mean feeling calm all the time. It means having practices you can lean on when life gets full. Welli Mind brings together coaching and experiential wellness.</p>
+      <div class="cta-row"><a class="btn btn-heritage" href="#join">Join the Welli List</a></div>
+    </div>
+    <img src="../assets/photos/yoga-group.jpg" alt="Group stretching together outdoors">
+  </div>
+</section>
+<section class="section" aria-labelledby="ss-h">
+  <div class="wrap feature-grid">
+    <img src="../assets/photos/calm-woman.jpg" alt="Woman sitting quietly in a garden" loading="lazy">
+    <div>
+      <span class="eyebrow">A place to start</span>
+      <h2 id="ss-h">Shift Sessions with Remi</h2>
+      <p class="accent">Come as you are. Let us see what shifts.</p>
+      <p class="lead">Personal one-on-one sessions with Remi Rae, Club Welli's founder. A blend of breathwork, reflection and coaching for anyone who wants to slow down and get curious about the life they are living.</p>
+    </div>
+  </div>
+</section>
+<section class="section tone-ivory2">
+  <div class="wrap">
+    <span class="eyebrow">What Welli Mind offers</span>
+    <h2>Practices for navigating life.</h2>
+    <div class="card-grid four"><article class="card"><h3>Coaching</h3><p>Notice patterns, grow emotional awareness and make room for personal growth.</p></article><article class="card"><h3>Breathwork</h3><p>Guided breathing in one-on-one, group and virtual sessions.</p></article><article class="card"><h3>Energy work</h3><p>Reiki and other restful energetic practices.</p></article><article class="card"><h3>Sound and meditation</h3><p>Sound healing and guided meditation for a busy mind.</p></article><article class="card"><h3>Nervous system</h3><p>Simple regulation practices and the why behind them.</p></article><article class="card"><h3>Workshops</h3><p>Intention setting, values, identity and relationships.</p></article><article class="card"><h3>Digital programs</h3><p>Guided practices, workbooks and resources to use at home.</p></article></div>
+  </div>
+</section><section class="section note-band"><div class="wrap"><p><b>Please note.</b> Welli Mind offers coaching and experiential wellness. It is not clinical mental health treatment and does not replace care from your doctor or therapist. For medical care, visit <a href="https://welli.health">Welli Health</a>.</p></div></section><section class="section signup" id="join">
+  <div class="wrap">
+    <span class="eyebrow">The Welli List</span>
+    <h2>Get first access</h2>
+    <p class="lead">Shift Sessions and programs will open in small numbers. Join the Welli List to hear first.</p>
+    <form class="signup-form" data-kit-form="10350930"><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-ivory" type="submit">Join the Welli List</button></form>
+    <p class="signup-note">Free. Stories, event news and first access to tickets.</p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="../assets/brand/welli-ivory.svg" alt="Welli" width="180" height="77">
+        <p class="footer-motto">A life well lived.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="https://welli.health">Welli Health</a><a href="../mind/">Welli Mind</a><a href="../body/">Welli Body</a><a href="../social/">Welli Social</a><a href="../journal/">Live Welli</a><a href="../shop/">Welli Shop</a>
+      </nav>
+    </div>
+    <p class="fine">Starting in Park City, Heber Valley and greater Salt Lake City. Wellness practices complement clinical care; they never replace it. Medical care is offered only through Welli Health, and clinical information is never shared with our other programs without your consent. &copy; 2026 Club Welli. All rights reserved.</p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('form.signup-form').forEach(function (f) {
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = f.querySelector('input[type=email]').value.trim(); if (!email) return;
+    var id = f.getAttribute('data-kit-form');
+    var done = function () { f.outerHTML = '<p class="signup-done">Thank you. You are on the Welli List.</p>'; };
+    if (!id) return done();
+    var body = new FormData(); body.append('email_address', email);
+    fetch('https://app.kit.com/forms/' + id + '/subscriptions', { method: 'POST', body: body, mode: 'no-cors' }).then(done, done);
+  });
+});
+</script>
+</body>
+</html>

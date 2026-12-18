@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welli Body | Club Welli</title>
+<meta name="description" content="Training, strength, mobility and recovery to experience more of life.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F7F2E8">
+<meta property="og:title" content="Welli Body | Club Welli">
+<meta property="og:description" content="Training, strength, mobility and recovery to experience more of life.">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@1,8..60,400;1,8..60,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/club.css">
+</head>
+<body class="pg-body">
+<header class="site-header">
+  <div class="wrap">
+    <a class="badge-link" href="../" aria-label="Club Welli home"><img src="../assets/brand/badge-heritage.svg" alt="Club Welli" width="52" height="52"></a>
+    <nav class="nav" aria-label="Main">
+      <a class="ext" href="https://welli.health">Health</a>
+      <a href="../mind/">Mind</a>
+      <a href="../body/" aria-current="page">Body</a>
+      <a href="../social/">Social</a>
+      <a href="../journal/">Live Welli</a>
+      <a href="../shop/">Shop</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-hero tone-sage">
+  <div class="wrap page-hero-grid">
+    <div>
+      <span class="eyebrow">Welli Body &middot; Movement and vitality</span>
+      <h1>Strong enough for the life you want.</h1>
+      <p class="accent">Feel well. Live fully.</p>
+      <p class="lead">Welli Body is about building the physical capacity to experience more of life, beyond looks or weight. Train with qualified pros, in person and online.</p>
+      <div class="cta-row"><a class="btn btn-heritage" href="#join">Join the Welli List</a></div>
+    </div>
+    <img src="../assets/photos/strength-woman.jpg" alt="Woman strength training">
+  </div>
+</section><section class="section ">
+  <div class="wrap">
+    <span class="eyebrow">What Welli Body offers</span>
+    <h2>Move more. Enjoy more.</h2>
+    <div class="card-grid four"><article class="card"><h3>Personal training</h3><p>One-on-one fitness coaching built around you.</p></article><article class="card"><h3>Virtual training</h3><p>Remote coaching and workout plans you can do anywhere.</p></article><article class="card"><h3>Strength</h3><p>Resistance training and functional fitness for everyday life.</p></article><article class="card"><h3>Movement</h3><p>Mobility, flexibility and Pilates collaborations.</p></article><article class="card"><h3>Recovery</h3><p>Practical recovery education and practices.</p></article><article class="card"><h3>Nutrition</h3><p>General nutrition education, with support from qualified pros.</p></article><article class="card"><h3>Performance</h3><p>Build endurance, strength and capacity for what you love.</p></article><article class="card"><h3>Challenges</h3><p>Structured movement challenges to do together.</p></article></div>
+  </div>
+</section>
+<section class="section tone-sage-soft" aria-labelledby="mv-h">
+  <div class="wrap feature-grid">
+    <img src="../assets/photos/mobility-group.jpg" alt="Group doing mobility work together" loading="lazy">
+    <div>
+      <span class="eyebrow">How it works</span>
+      <h2 id="mv-h">Come for the movement. Stay for the people.</h2>
+      <p class="lead">Welli Body programs are led by qualified fitness and nutrition professionals, in person and online. Join a run with Welli Social, then keep the momentum going with a plan that fits your week.</p>
+    </div>
+  </div>
+</section>
+<section class="section signup" id="join">
+  <div class="wrap">
+    <span class="eyebrow">The Welli List</span>
+    <h2>Hear when training opens</h2>
+    <p class="lead">Welli Body programs are on the way. Join the Welli List to hear first.</p>
+    <form class="signup-form" data-kit-form="10350922"><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-ivory" type="submit">Join the Welli List</button></form>
+    <p class="signup-note">Free. Stories, event news and first access to tickets.</p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="../assets/brand/welli-ivory.svg" alt="Welli" width="180" height="77">
+        <p class="footer-motto">A life well lived.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="https://welli.health">Welli Health</a><a href="../mind/">Welli Mind</a><a href="../body/">Welli Body</a><a href="../social/">Welli Social</a><a href="../journal/">Live Welli</a><a href="../shop/">Welli Shop</a>
+      </nav>
+    </div>
+    <p class="fine">Starting in Park City, Heber Valley and greater Salt Lake City. Wellness practices complement clinical care; they never replace it. Medical care is offered only through Welli Health, and clinical information is never shared with our other programs without your consent. &copy; 2026 Club Welli. All rights reserved.</p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('form.signup-form').forEach(function (f) {
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = f.querySelector('input[type=email]').value.trim(); if (!email) return;
+    var id = f.getAttribute('data-kit-form');
+    var done = function () { f.outerHTML = '<p class="signup-done">Thank you. You are on the Welli List.</p>'; };
+    if (!id) return done();
+    var body = new FormData(); body.append('email_address', email);
+    fetch('https://app.kit.com/forms/' + id + '/subscriptions', { method: 'POST', body: body, mode: 'no-cors' }).then(done, done);
+  });
+});
+</script>
+</body>
+</html>
