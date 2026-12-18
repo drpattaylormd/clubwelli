@@ -140,7 +140,7 @@ def layout(root, title, desc, current, body, hero=False, path=None, image=None, 
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <img src="{root}assets/brand/club-wordmark-white.png" alt="Club Welli" width="220" height="123">
+        <img src="{root}assets/brand/monogram-white.png" alt="Club Welli" width="64" height="57">
         <p class="footer-motto">A life well lived.</p>
       </div>
       <nav aria-label="Footer">
@@ -588,12 +588,15 @@ def post_card(root, p, big=False):
 JOURNAL_COVERS = [
     ("The Journal", "Articles, essays and personal stories."),
     ("The Science", "Research broken down in plain language, clear about what is proven and what is still new."),
-    ("The Welli Edit", "Our newsletter of discoveries, good reads and upcoming events."),
+    ("The Welli Edit", "Our newsletter. The best of Live Welli in your inbox: new Journal pieces, research breakdowns, recommendations and event news. It is also the Welli List, the free first level of Welli Social."),
     ("The Library", "Books, podcasts and resources we love."),
     ("Conversations", "Interviews with experts and interesting people."),
     ("Guides", "Practical resources for living well."),
     ("Recommendations", "Products, places and experiences we would send a friend to."),
     ("Podcast", "A future Club Welli show. Stay tuned."),
+    ("Substack", "Longer reads and letters from the founders."),
+    ("Research digest", "The newest studies on living well, summed up."),
+    ("Book clubs", "Read together, then talk it through."),
 ]
 def journal_index(posts):
     r = "../"
@@ -614,7 +617,8 @@ def journal_index(posts):
     covers = "".join(f'<li><h3>{t}</h3><p>{d}</p></li>' for t, d in JOURNAL_COVERS)
     return hero(r, "journal-hero", "Calm mountain lake with a mirror reflection", "Live Welli &middot; Editorial and storytelling", "Be curious about the life you are living.",
         "Live Welli is our open front door, for everyone, including people not ready to book or attend. Stories, research made clear and conversations about living well.",
-        "Good reading for a good life.", ctas=[("#stories", "Read the Journal", "ivory"), ("#join", "Get The Welli Edit", "ivory-line")]) + f'''
+        "Good reading for a good life.", ctas=[("#stories", "Read the Journal", "ivory"), ("#join", "Get The Welli Edit", "ivory-line")],
+        mark=f'<img class="hero-seal" src="{r}assets/brand/live-seal-outline-white.png" alt="Live Welli" width="80" height="80">\n    ') + f'''
 <section class="section journal" id="stories" aria-labelledby="st-h">
   <div class="wrap">
     {sec_head("The Journal", "Stories for a life well lived.", "", False, "st-h")}
@@ -628,7 +632,7 @@ def journal_index(posts):
     <ul class="cover-list reveal">{covers}</ul>
   </div>
 </section>
-''' + note("<b>Our promise.</b> Live Welli is for learning, not medical advice. Partner content and recommendations are always clearly labeled, and our recommendations are never for sale.") + signup("journal", "Get The Welli Edit", "Join the Welli List and the first issue lands in your inbox.", "Subscribe") + r'''
+''' + note("<b>Our promise.</b> Live Welli is for learning, not medical advice. Partner content and recommendations are always clearly labeled, and our recommendations are never for sale.") + signup("journal", "Get The Welli Edit", "The best of Live Welli in your inbox: new Journal pieces, research breakdowns, recommendations and event news. Subscribing puts you on the Welli List, the free first level of Welli Social.", "Subscribe") + r'''
 <script>
 (function () {
   var chips = document.querySelectorAll('.chips .chip'); if (!chips.length) return;
