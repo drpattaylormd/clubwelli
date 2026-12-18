@@ -2,10 +2,11 @@
 """Club Welli static site (clubwelli.com, GitHub Pages from main /).
 Pages are written to the repo root from the templates in this file. Run: python3 _src/build.py
 PLACEHOLDER COPY: every block marked <!-- placeholder --> is draft copy for Pat to replace (2026-12-17).
-Kit: set KIT_FORM to the Club Welli form id once it exists; each page tags its own interest."""
+Kit: each page posts to its own Kit form (KIT_FORMS)."""
 import os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-KIT_FORM = ""  # e.g. "1234567"
+# Kit form IDs (Club Welli Kit account, created 2026-12-17). One form per page, so signups show which page they came from.
+KIT_FORMS = {"club-welli": "10350922", "club-welli-events": "10350927", "club-welli-coaching": "10350930", "club-welli-apparel": "10350931"}
 HEALTH_URL = "https://welli.health"
 
 def layout(root, title, desc, current, body):
@@ -65,7 +66,6 @@ document.querySelectorAll('form.signup-form').forEach(function (f) {{
     var done = function () {{ f.outerHTML = '<p class="signup-done">Thanks. You are on the list.</p>'; }};
     if (!id) return done();
     var body = new FormData(); body.append('email_address', email);
-    var tag = f.getAttribute('data-kit-tag'); if (tag) body.append('tags[]', tag);
     fetch('https://app.kit.com/forms/' + id + '/subscriptions', {{ method: 'POST', body: body, mode: 'no-cors' }}).then(done, done);
   }});
 }});
@@ -80,7 +80,7 @@ def signup(tag, heading, text, button="Join the list"):
     <span class="eyebrow">Stay in the loop</span>
     <h2>{heading}</h2>
     <p class="lead">{text}</p>
-    <form class="signup-form" data-kit-form="{KIT_FORM}" data-kit-tag="{tag}"><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-cream" type="submit">{button}</button></form>
+    <form class="signup-form" data-kit-form="{KIT_FORMS[tag]}"><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-cream" type="submit">{button}</button></form>
   </div>
 </section>'''
 

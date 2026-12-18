@@ -55,7 +55,7 @@
     <span class="eyebrow">Stay in the loop</span>
     <h2>Get first access to coaching</h2>
     <p class="lead">Spots will be limited. Join the list to hear when coaching opens.</p>
-    <form class="signup-form" data-kit-form="" data-kit-tag="club-welli-coaching"><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-cream" type="submit">Get early access</button></form>
+    <form class="signup-form" data-kit-form="10350930"><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-cream" type="submit">Get early access</button></form>
   </div>
 </section>
 </main>
@@ -79,7 +79,6 @@ document.querySelectorAll('form.signup-form').forEach(function (f) {
     var done = function () { f.outerHTML = '<p class="signup-done">Thanks. You are on the list.</p>'; };
     if (!id) return done();
     var body = new FormData(); body.append('email_address', email);
-    var tag = f.getAttribute('data-kit-tag'); if (tag) body.append('tags[]', tag);
     fetch('https://app.kit.com/forms/' + id + '/subscriptions', { method: 'POST', body: body, mode: 'no-cors' }).then(done, done);
   });
 });
