@@ -228,8 +228,8 @@ def signup(tag, heading, text, button="Join the Welli List", note_text="Free. St
 def home():
     r = "./"
     return f'''<section class="intro" aria-label="A life well lived">
-  <video class="v-desk" src="./assets/video/club-intro.mp4" poster="./assets/video/club-intro-end.jpg" muted playsinline preload="none" aria-label="A Life Well Lived becomes the Welli logo"></video>
-  <video class="v-mob" src="./assets/video/club-intro-mobile.mp4" poster="./assets/video/club-intro-mobile-end.jpg" muted playsinline preload="none" aria-label="A Life Well Lived becomes the Welli logo"></video>
+  <video class="v-desk" src="./assets/video/club-intro.mp4" poster="./assets/video/club-intro-end.jpg" muted playsinline preload="none" aria-label="A life well lived becomes the Welli logo, with Club Welli beneath it"></video>
+  <video class="v-mob" src="./assets/video/club-intro-mobile.mp4" poster="./assets/video/club-intro-mobile-end.jpg" muted playsinline preload="none" aria-label="A life well lived becomes the Welli logo, with Club Welli beneath it"></video>
   <a class="intro-down" href="#welcome" aria-label="Scroll to welcome"><span></span></a>
 </section>
 
