@@ -205,6 +205,8 @@ a.tile:hover img { transform: scale(1.04); }
 .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 36px; align-items: flex-start; }
 .footer-grid img { width: 64px; height: auto; }
 .footer-motto { font-family: var(--serif); font-style: italic; font-size: 20px; margin: 16px 0 0; }
+.footer-contact { margin: 12px 0 0; font-size: 15px; }
+.footer-contact a { color: inherit; }
 .footer-grid nav { display: flex; flex-wrap: wrap; gap: 4px 30px; }
 .footer-grid nav a { display: inline-block; padding: 12px 0; text-decoration: none; font-size: 12px; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; }
 .footer-grid nav a:hover { text-decoration: underline; }

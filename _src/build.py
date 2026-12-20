@@ -142,6 +142,7 @@ def layout(root, title, desc, current, body, hero=False, path=None, image=None, 
       <div>
         <img src="{root}assets/brand/monogram-white.png" alt="Club Welli" width="64" height="57">
         <p class="footer-motto">A life well lived.</p>
+        <p class="footer-contact">Questions? <a href="mailto:team@clubwelli.com">team@clubwelli.com</a></p>
       </div>
       <nav aria-label="Footer">
         <a href="{HEALTH_URL}">Welli Health</a><a href="{root}mind/">Welli Mind</a><a href="{root}body/">Welli Body</a><a href="{root}social/">Welli Social</a><a href="{root}journal/">Live Welli</a><a href="{root}shop/">Welli Shop</a>
