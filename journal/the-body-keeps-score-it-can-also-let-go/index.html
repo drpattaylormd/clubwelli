@@ -96,7 +96,7 @@
     <span class="eyebrow">The Welli List</span>
     <h2>Get The Welli Edit</h2>
     <p class="lead">Join the Welli List and new stories land in your inbox.</p>
-    <form class="signup-form" data-kit-form="10350922"><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-ivory" type="submit">Subscribe</button></form>
+    <form class="signup-form" data-page="journal"><span class="sf-extra" aria-hidden="true"><input type="text" name="fax_line" tabindex="-1" autocomplete="off"></span><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-ivory" type="submit">Subscribe</button></form>
     <p class="signup-note">Free. Stories, event news and first access to tickets.</p>
   </div>
 </section>
@@ -145,12 +145,20 @@
   document.querySelectorAll('form.signup-form').forEach(function (f) {
     f.addEventListener('submit', function (e) {
       e.preventDefault();
-      var email = f.querySelector('input[type=email]').value.trim(); if (!email) return;
-      var id = f.getAttribute('data-kit-form'), msg = f.getAttribute('data-done') || 'Thank you. You are on the Welli List.';
-      var done = function () { var p = document.createElement('p'); p.className = 'signup-done'; p.textContent = msg; f.replaceWith(p); };
-      if (!id) return done();
-      var body = new FormData(); body.append('email_address', email);
-      fetch('https://app.kit.com/forms/' + id + '/subscriptions', { method: 'POST', body: body, mode: 'no-cors' }).then(done, done);
+      var email = f.querySelector('input[type=email]').value.trim().toLowerCase(); if (!email) return;
+      var msg = f.getAttribute('data-done') || 'Thank you. You are on the Welli List.', btn = f.querySelector('button');
+      var done = function () { var p = document.createElement('p'); p.className = 'signup-done'; p.setAttribute('role', 'status'); p.textContent = msg; f.replaceWith(p); };
+      var fail = function () {
+        btn.disabled = false;
+        var p = f.querySelector('.signup-error');
+        if (!p) { p = document.createElement('p'); p.className = 'signup-error'; p.setAttribute('role', 'alert'); f.appendChild(p); }
+        p.textContent = 'That did not go through. Please check your email address and try again.';
+      };
+      if (f.querySelector('[name=fax_line]').value) return done(); /* a bot filled the hidden field */
+      btn.disabled = true;
+      fetch('https://iobynkflurcwezavnptt.supabase.co/rest/v1/newsletter_signups', { method: 'POST', headers: { apikey: 'sb_publishable_zkeyYxAtz5vhbvJb0aY18Q_IkVMd_Rh', 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+        body: JSON.stringify({ email: email, page: f.getAttribute('data-page') }) })
+        .then(function (r) { if (r.ok || r.status === 409) done(); else fail(); }, fail); /* 409: already signed up */
     });
   });
 })();

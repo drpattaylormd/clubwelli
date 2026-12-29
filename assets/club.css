@@ -272,6 +272,8 @@ a.p-card:hover .p-img img { transform: scale(1.035); }
 .chip:hover { border-color: var(--heritage); }
 .chip[aria-pressed="true"] { background: var(--heritage); border-color: var(--heritage); color: var(--ivory); }
 .pdp-form { margin-top: 34px; padding-top: 28px; border-top: 1px solid var(--line); }
+.sf-extra { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.signup-error { flex: 1 1 100%; margin: 4px 0 0; font-size: 15px; }
 .pdp-form .signup-form { justify-content: flex-start; margin: 0; max-width: none; }
 .pdp-form input[type=email] { border-color: var(--line); background: #fff; }
 .pdp-form .signup-done { color: var(--heritage); text-align: left; font-size: 16px; margin: 0; }

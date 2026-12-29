@@ -14,15 +14,17 @@ Preview unpublished journal posts locally (never in CI): python3 _src/build.py -
   - Photos: free stock from Unsplash only (Unsplash License), listed in _src/photos.json, which also writes
     assets/photos/CREDITS.md. No AI lifestyle images. Merch mockups live in assets/merch.
   - Copy: grade 8 or lower, no em or en dashes, no prices, no medical claims. write() refuses dashes and prices.
-Kit: each page posts to a Kit form (KIT_FORMS). Older URLs redirect to the new pillar pages."""
+Signups: every form saves to Supabase (newsletter_signups), which passes them to Paubox. Older URLs redirect to the new pillar pages."""
 import os, re, sys, json, html, hashlib, datetime
 from email.utils import format_datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "_src")
 SITE = "https://clubwelli.com"
-# Kit form IDs (created 2026-12-17; their names in Kit still say club-welli/events/coaching/apparel).
-KIT_FORMS = {"home": "10350922", "social": "10350927", "mind": "10350930", "shop": "10350931", "journal": "10350922", "body": "10350922"}
+# Signup forms save here. The key is publishable and can only add signups, never read them.
+SIGNUP_URL = "https://iobynkflurcwezavnptt.supabase.co/rest/v1/newsletter_signups"
+SIGNUP_KEY = "sb_publishable_zkeyYxAtz5vhbvJb0aY18Q_IkVMd_Rh"
+SIGNUP_TRAP = '<span class="sf-extra" aria-hidden="true"><input type="text" name="fax_line" tabindex="-1" autocomplete="off"></span>'
 HEALTH_URL = "https://welli.health"
 MANIFESTO = "More present. More connected. More alive."
 DRAFTS = "--drafts" in sys.argv
@@ -74,16 +76,24 @@ SCRIPT = r"""<script>
   document.querySelectorAll('form.signup-form').forEach(function (f) {
     f.addEventListener('submit', function (e) {
       e.preventDefault();
-      var email = f.querySelector('input[type=email]').value.trim(); if (!email) return;
-      var id = f.getAttribute('data-kit-form'), msg = f.getAttribute('data-done') || 'Thank you. You are on the Welli List.';
-      var done = function () { var p = document.createElement('p'); p.className = 'signup-done'; p.textContent = msg; f.replaceWith(p); };
-      if (!id) return done();
-      var body = new FormData(); body.append('email_address', email);
-      fetch('https://app.kit.com/forms/' + id + '/subscriptions', { method: 'POST', body: body, mode: 'no-cors' }).then(done, done);
+      var email = f.querySelector('input[type=email]').value.trim().toLowerCase(); if (!email) return;
+      var msg = f.getAttribute('data-done') || 'Thank you. You are on the Welli List.', btn = f.querySelector('button');
+      var done = function () { var p = document.createElement('p'); p.className = 'signup-done'; p.setAttribute('role', 'status'); p.textContent = msg; f.replaceWith(p); };
+      var fail = function () {
+        btn.disabled = false;
+        var p = f.querySelector('.signup-error');
+        if (!p) { p = document.createElement('p'); p.className = 'signup-error'; p.setAttribute('role', 'alert'); f.appendChild(p); }
+        p.textContent = 'That did not go through. Please check your email address and try again.';
+      };
+      if (f.querySelector('[name=fax_line]').value) return done(); /* a bot filled the hidden field */
+      btn.disabled = true;
+      fetch('SIGNUP_URL', { method: 'POST', headers: { apikey: 'SIGNUP_KEY', 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+        body: JSON.stringify({ email: email, page: f.getAttribute('data-page') }) })
+        .then(function (r) { if (r.ok || r.status === 409) done(); else fail(); }, fail); /* 409: already signed up */
     });
   });
 })();
-</script>"""
+</script>""".replace("SIGNUP_URL", SIGNUP_URL).replace("SIGNUP_KEY", SIGNUP_KEY)
 
 def layout(root, title, desc, current, body, hero=False, path=None, image=None, og_type="website", head_extra=""):
     def nav(href, label, key, ext=False):
@@ -220,7 +230,7 @@ def signup(tag, heading, text, button="Join the Welli List", note_text="Free. St
     <span class="eyebrow">The Welli List</span>
     <h2>{heading}</h2>
     <p class="lead">{text}</p>
-    <form class="signup-form" data-kit-form="{KIT_FORMS[tag]}"><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-ivory" type="submit">{button}</button></form>
+    <form class="signup-form" data-page="{tag}">{SIGNUP_TRAP}<input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-ivory" type="submit">{button}</button></form>
     <p class="signup-note">{note_text}</p>
   </div>
 </section>'''
@@ -806,7 +816,7 @@ def product_page(p):
         {sw_html}{pl_html}
         <div class="pdp-form" id="join">
           <p class="opt-label">Notify me when it drops</p>
-          <form class="signup-form" data-kit-form="{KIT_FORMS["shop"]}" data-done="Thank you. We will email you when it drops."><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-heritage" type="submit">Notify me</button></form>
+          <form class="signup-form" data-page="shop" data-done="Thank you. We will email you when it drops.">{SIGNUP_TRAP}<input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-heritage" type="submit">Notify me</button></form>
           <p class="small">Free. You will also join the Welli List. Unsubscribe any time.</p>
         </div>
         <div class="pdp-story">

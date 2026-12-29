@@ -57,7 +57,7 @@
         <div class="opt"><span class="opt-label">Colorway: <b class="opt-c">Cadet Blue</b></span><div class="swatches"><button class="swatch" type="button" data-c="Cadet Blue" aria-pressed="true" aria-label="Cadet Blue" style="--sw:#5F7F9E"></button><button class="swatch" type="button" data-c="Evergreen" aria-pressed="false" aria-label="Evergreen" style="--sw:#2F4A3C"></button><button class="swatch" type="button" data-c="Griffin" aria-pressed="false" aria-label="Griffin" style="--sw:#6E6E6A"></button><button class="swatch" type="button" data-c="True Navy" aria-pressed="false" aria-label="True Navy" style="--sw:#1C2438"></button><button class="swatch" type="button" data-c="Bright White" aria-pressed="false" aria-label="Bright White" style="--sw:#F4F3EF"></button></div></div><div class="opt"><span class="opt-label">Logo placement</span><div class="chips"><button class="chip" type="button" data-p="Small W, left chest" aria-pressed="true">Small W, left chest</button><button class="chip" type="button" data-p="Club Welli seal, left chest" aria-pressed="false">Club Welli seal, left chest</button><button class="chip" type="button" data-p="Club tile, left chest" aria-pressed="false">Club tile, left chest</button></div></div>
         <div class="pdp-form" id="join">
           <p class="opt-label">Notify me when it drops</p>
-          <form class="signup-form" data-kit-form="10350931" data-done="Thank you. We will email you when it drops."><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-heritage" type="submit">Notify me</button></form>
+          <form class="signup-form" data-page="shop" data-done="Thank you. We will email you when it drops."><span class="sf-extra" aria-hidden="true"><input type="text" name="fax_line" tabindex="-1" autocomplete="off"></span><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn btn-heritage" type="submit">Notify me</button></form>
           <p class="small">Free. You will also join the Welli List. Unsubscribe any time.</p>
         </div>
         <div class="pdp-story">
@@ -139,12 +139,20 @@
   document.querySelectorAll('form.signup-form').forEach(function (f) {
     f.addEventListener('submit', function (e) {
       e.preventDefault();
-      var email = f.querySelector('input[type=email]').value.trim(); if (!email) return;
-      var id = f.getAttribute('data-kit-form'), msg = f.getAttribute('data-done') || 'Thank you. You are on the Welli List.';
-      var done = function () { var p = document.createElement('p'); p.className = 'signup-done'; p.textContent = msg; f.replaceWith(p); };
-      if (!id) return done();
-      var body = new FormData(); body.append('email_address', email);
-      fetch('https://app.kit.com/forms/' + id + '/subscriptions', { method: 'POST', body: body, mode: 'no-cors' }).then(done, done);
+      var email = f.querySelector('input[type=email]').value.trim().toLowerCase(); if (!email) return;
+      var msg = f.getAttribute('data-done') || 'Thank you. You are on the Welli List.', btn = f.querySelector('button');
+      var done = function () { var p = document.createElement('p'); p.className = 'signup-done'; p.setAttribute('role', 'status'); p.textContent = msg; f.replaceWith(p); };
+      var fail = function () {
+        btn.disabled = false;
+        var p = f.querySelector('.signup-error');
+        if (!p) { p = document.createElement('p'); p.className = 'signup-error'; p.setAttribute('role', 'alert'); f.appendChild(p); }
+        p.textContent = 'That did not go through. Please check your email address and try again.';
+      };
+      if (f.querySelector('[name=fax_line]').value) return done(); /* a bot filled the hidden field */
+      btn.disabled = true;
+      fetch('https://iobynkflurcwezavnptt.supabase.co/rest/v1/newsletter_signups', { method: 'POST', headers: { apikey: 'sb_publishable_zkeyYxAtz5vhbvJb0aY18Q_IkVMd_Rh', 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+        body: JSON.stringify({ email: email, page: f.getAttribute('data-page') }) })
+        .then(function (r) { if (r.ok || r.status === 409) done(); else fail(); }, fail); /* 409: already signed up */
     });
   });
 })();
